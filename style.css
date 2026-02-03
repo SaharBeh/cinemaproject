@@ -1,0 +1,45 @@
+body{
+   
+    color: rgb(239, 244, 249);
+ background: linear-gradient(120deg, #0f0f0f, #2c2c2c, #bfbfbf);
+   
+}
+h1{
+    text-align: center;
+    font-family: cursive;
+}
+h3{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     
+
+}
+div{
+    border: 3px double rgb(241, 234, 234);
+    border-radius: 30px;
+    margin: 60px;
+    box-shadow:  0 0 30px 20px rgba(241, 249, 244, 0.5);
+    
+}
+section{
+    text-align: center;
+    padding: 20px;
+}
+button{
+    height: 40px;
+    width:100px ;
+    border-radius: 5px;
+    background-color: rgba(165, 232, 238, 0.511);
+    color: rgb(224, 229, 233);
+      
+   
+}
+video{
+    display: block;
+   margin:  0 auto;
+   border-radius: 15px;
+   border: 2px solid rgb(236, 208, 208) ;
+   box-shadow:  0 0 20px 10px rgba(241, 249, 244, 0.5);
+   
+    
+}
